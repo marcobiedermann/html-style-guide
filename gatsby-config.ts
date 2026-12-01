@@ -2,6 +2,7 @@ import type { GatsbyConfig } from 'gatsby';
 import { resolve } from 'node:path';
 
 const config: GatsbyConfig = {
+  pathPrefix: '/html-style-guide',
   siteMetadata: {
     title: 'HTML Style Guide',
     description: 'A style guide which helps you write better, performant, structured, scalable and maintainable HTML.',
