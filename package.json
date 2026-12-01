@@ -37,7 +37,7 @@
     "tips"
   ],
   "author": "Marco Biedermann",
-  "homepage": "https://www.marcobiedermann",
+  "homepage": "https://marcobiedermann.github.io/html-style-guide/",
   "license": "ISC",
   "dependencies": {
     "gatsby": "^5.16.1",
