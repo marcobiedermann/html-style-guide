@@ -1,3 +1,4 @@
+import { withPrefix } from 'gatsby';
 import { startCase } from 'lodash-es';
 import React, { ReactNode } from 'react';
 import { Aside, Content, Footer, GitHub, Grid, Header, Main, Navigation } from '../../components';
@@ -22,7 +23,7 @@ function Default(props: DefaultProps) {
       <Header>
         <GitHub {...github} />
         <h1>{title}</h1>
-        <img src="/images/html5.svg" alt="HTML5 Logo" width="160" height="183" />
+        <img src={withPrefix('/images/html5.svg')} alt="HTML5 Logo" width="160" height="183" />
       </Header>
 
       <Content>
