@@ -1,5 +1,5 @@
-import React, { HTMLAttributes } from 'react';
-import { navigation } from './navigation.module.css';
+import type { HTMLAttributes, JSX } from 'react';
+import styles from './navigation.module.css';
 
 interface Route {
   name: string;
@@ -14,7 +14,7 @@ function Navigation(props: NavigationProps): JSX.Element {
   const { routes } = props;
 
   return (
-    <nav className={navigation}>
+    <nav className={styles.navigation}>
       <ul>
         {routes.map((route) => {
           const { name, path } = route;

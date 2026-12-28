@@ -13,9 +13,9 @@ updates:
         patterns:
           - '@typescript-eslint/*'
           - 'eslint*'
-      gatsby:
+      next:
         patterns:
-          - 'gatsby*'
+          - 'next*'
       lodash:
         patterns:
           - '@types/lodash-es'

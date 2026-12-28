@@ -22,5 +22,3 @@ export * from './Row';
 export { default as Row } from './Row';
 export * from './Section';
 export { default as Section } from './Section';
-export * from './SEO';
-export { default as SEO } from './SEO';

@@ -1,4 +1,5 @@
-.cache
+.next
 node_modules
-public
+out
+next-env.d.ts
 .DS_Store

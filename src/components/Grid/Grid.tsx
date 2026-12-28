@@ -1,12 +1,12 @@
-import React, { HTMLAttributes, ReactNode } from 'react';
-import { grid } from './grid.module.css';
+import type { HTMLAttributes, JSX, ReactNode } from 'react';
+import styles from './grid.module.css';
 
 interface GridProps extends HTMLAttributes<HTMLDivElement> {
   children: ReactNode;
 }
 
 function Grid(props: GridProps): JSX.Element {
-  return <div className={grid} {...props} />;
+  return <div className={styles.grid} {...props} />;
 }
 
 export type { GridProps };
