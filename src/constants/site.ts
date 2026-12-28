@@ -1,4 +1,4 @@
-export const basePath = '/html-style-guide';
+export const basePath = process.env.NODE_ENV === 'production' ? '/html-style-guide' : '';
 
 export const site = {
   title: 'HTML Style Guide',
