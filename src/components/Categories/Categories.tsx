@@ -1,4 +1,4 @@
-import React from 'react';
+import type { JSX } from 'react';
 import type { CategoryProps } from '../Category';
 import Category from '../Category';
 import Section from '../Section';

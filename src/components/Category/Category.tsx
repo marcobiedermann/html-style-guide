@@ -1,7 +1,5 @@
-/* eslint-disable react/no-danger */
-
 import { startCase } from 'lodash-es';
-import React, { ReactNode } from 'react';
+import type { JSX, ReactNode } from 'react';
 import Column from '../Column';
 import Row from '../Row';
 

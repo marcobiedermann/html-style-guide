@@ -1,29 +1,23 @@
-import { withPrefix } from 'gatsby';
 import { startCase } from 'lodash-es';
-import React, { ReactNode } from 'react';
+import Image from 'next/image';
+import type { ReactNode } from 'react';
 import { Aside, Content, Footer, GitHub, Grid, Header, Main, Navigation } from '../../components';
-import useIndexPage from '../../hooks';
+import { basePath, site } from '../../constants/site';
 
 interface DefaultProps {
   children: ReactNode;
+  distinct: string[];
 }
 
 function Default(props: DefaultProps) {
-  const { children } = props;
-
-  const {
-    allMarkdownRemark: { distinct },
-    site: {
-      siteMetadata: { github, title },
-    },
-  } = useIndexPage();
+  const { children, distinct } = props;
 
   return (
     <>
       <Header>
-        <GitHub {...github} />
-        <h1>{title}</h1>
-        <img src={withPrefix('/images/html5.svg')} alt="HTML5 Logo" width="160" height="183" />
+        <GitHub url={site.githubUrl} />
+        <h1>{site.title}</h1>
+        <Image src={`${basePath}/images/html5.svg`} alt="HTML5 Logo" width={160} height={183} unoptimized />
       </Header>
 
       <Content>
@@ -42,7 +36,7 @@ function Default(props: DefaultProps) {
       <Footer>
         <Grid>
           <p>
-            <a href={github.url} target="_blank" rel="noopener noreferrer">
+            <a href={site.githubUrl} target="_blank" rel="noopener noreferrer">
               GitHub
             </a>
           </p>

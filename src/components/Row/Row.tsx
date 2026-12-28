@@ -1,12 +1,12 @@
-import React, { HTMLAttributes, ReactNode } from 'react';
-import { row } from './row.module.css';
+import type { HTMLAttributes, JSX, ReactNode } from 'react';
+import styles from './row.module.css';
 
 interface RowProps extends HTMLAttributes<HTMLDivElement> {
   children: ReactNode;
 }
 
 function Row(props: RowProps): JSX.Element {
-  return <div className={row} {...props} />;
+  return <div className={styles.row} {...props} />;
 }
 
 export type { RowProps };
