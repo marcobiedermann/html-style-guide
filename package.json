@@ -64,14 +64,14 @@
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.3",
     "husky": "^9.1.7",
-    "lint-staged": "^16.2.7",
-    "prettier": "^3.7.4",
+    "lint-staged": "^17.7.1",
+    "prettier": "^3.10.3",
     "stylelint": "^16.26.1",
     "stylelint-config-standard": "^36.0.1",
     "stylelint-order": "^6.0.4",
     "stylelint-selector-bem-pattern": "^4.0.1",
-    "typescript": "^5.9.3",
-    "vitest": "^4.1.12"
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "**/*": "npm run format"
