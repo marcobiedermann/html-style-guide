@@ -69,7 +69,7 @@
     "stylelint": "^16.26.1",
     "stylelint-config-standard": "^36.0.1",
     "stylelint-order": "^6.0.4",
-    "stylelint-selector-bem-pattern": "^4.0.1",
+    "stylelint-selector-bem-pattern": "^5.0.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
